@@ -1,4 +1,4 @@
-This document provides a technical description of the project and explains the working of the project.
+This page provides a technical description of the project and explains the working of the project.
 
 **Features**
 
@@ -11,7 +11,7 @@ In this application a user can
 
 **APIs Used**
 
-This application used GroupDocs.Comparison API for Java v16.11.0 to compare two documents and GroupDocs.Viewer API for Java v3.7.0 to view the compared document
+This application used GroupDocs.Comparison API for Java v16.11.0 to compare two documents and GroupDocs.Viewer API for Java v3.7.0 to view the compared document.
 
 **Description of Code:**
 
